@@ -99,7 +99,7 @@ NORA and Escher, wait for the green **TALK** light first.
 |---|---|---|
 | **RADE V1 and V2** | HF, on SSB | anyone using [FreeDV](https://freedv.org) RADE |
 | **[Mondrian](https://ibelinp.github.io/mondrian-vocoder-demo/)** | HF, on SSB | other Mondrian stations |
-| **[NORA](https://github.com/ibelinp/nora-vocoder)** | HF, on SSB, narrower | other NORA stations |
+| **[NORA](https://github.com/ibelinp/nora-vocoder)** V1 and V2 | HF, on SSB, narrower | other NORA stations on the same version |
 | **[Escher](https://ibelinp.github.io/escher-vocoder-demo/)** | FM, on 10 meters and up | other Escher stations |
 
 CuteRemote and SpectraRemote use the same digital voice, so they can talk to each other.
@@ -110,8 +110,9 @@ CuteRemote and SpectraRemote use the same digital voice, so they can talk to eac
 - **Mondrian** is my own neural digital voice for HF: clear, full speech with no hiss, in an
   ordinary SSB channel, and it gets rougher little by little instead of cutting out.
   [Hear it next to SSB and RADE](https://ibelinp.github.io/mondrian-vocoder-demo/).
-- **NORA** is a narrower experiment based on Mondrian, about 1.4 kHz wide. Mondrian stations
-  can't hear it, so both ends must pick NORA.
+- **NORA** is a narrower experiment based on Mondrian. **V2**, the default, is about 0.8 kHz
+  wide and V1 about 1.4 kHz. Mondrian can't hear either, and V1 and V2 can't hear each other,
+  so both ends must pick NORA and the same version. SpectraRemote 0.9.13 has V1 only.
 - **Escher** is the same idea for FM channels.
   [Hear it next to ordinary FM](https://ibelinp.github.io/escher-vocoder-demo/). It was designed
   for a software-defined radio. Here it goes through the radio's normal FM audio, so it needs a
