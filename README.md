@@ -6,7 +6,7 @@
 
 by Pieter Ibelings (N4IP)
 
-CuteRemote runs an IC-7300MK2 or IC-705 from your computer. You get the radio's live
+CuteRemote runs an IC-7300MK2, IC-705 or IC-7760 from your computer. You get the radio's live
 spectrum and waterfall, its controls, and its audio both ways. FT8, JS8, APRS, SSTV and
 digital voice are built in, so there are no virtual audio cables to set up and no second
 program to run.
@@ -49,6 +49,7 @@ time, Windows SmartScreen says it "protected your PC", because the program isn't
 | **IC-7300MK2** | ✅ Ethernet | should work, not yet tried |
 | **IC-705** | ✅ Wi-Fi | ✅ |
 | **IC-7300** (the original) | no network port | should work, not yet tried |
+| **IC-7760** | new in 0.1.4, not yet tried: [setup](SETUP_IC-7760.md) | should work, not yet tried |
 
 The ✅s are what I run here. "Should work" means the radio speaks the same language over
 USB, but I haven't had one on my desk. If you try one, please
@@ -66,6 +67,7 @@ The radio needs a few menu settings, once. The steps for your radio and connecti
 
 - [IC-7300MK2 on the network](SETUP_IC-7300MK2.md)
 - [IC-705 on Wi-Fi](SETUP_IC-705.md)
+- [IC-7760 on the network](SETUP_IC-7760.md) (new, not yet tried with a radio)
 - [Any of them on a USB cable](SETUP_USB.md)
 
 On the network, click **Find** beside the address in the Connect window: it looks for Icom
