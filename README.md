@@ -31,6 +31,9 @@ as the network.
 This is a **beta**. It's free to use, and it isn't open source: this page has the program,
 not the code. Updating keeps your settings.
 
+> ⚠️ **CuteRemote comes as is, with no warranty.** It can make your radio transmit, so a
+> control operator must be present whenever it's connected: see [On the air](#on-the-air).
+
 **Mac:** open the DMG and drag CuteRemote to Applications.
 
 **Windows:** unzip the folder anywhere you like (Documents is fine) and run
@@ -121,8 +124,17 @@ the station you're hearing. Tick **REPORT** to show your station on the public
 
 ## On the air
 
-You are the control operator. Keep an eye on the radio when you transmit, start with low power,
-and don't leave it unattended. FFT ID and CW ID transmit as soon as you click them.
+You are the control operator, and you are responsible for everything your station transmits.
+CuteRemote is provided as is, with no warranty of any kind (see [LICENSE.txt](LICENSE.txt)).
+
+- **Be there whenever it can transmit.** Some modes transmit by themselves: the timed APRS
+  beacon, APRS replies and acknowledgements, and FT8 and JS8 auto-sequencing. Don't leave a
+  station running unattended.
+- **Set your radio's own Time-Out Timer (TOT)**, so the radio unkeys itself whatever happens
+  to the network or the computer. A remote over Wi-Fi can lose its link in the middle of a
+  transmission.
+- **Start with low power**, and keep an eye on the radio when you transmit. FFT ID and CW ID
+  transmit as soon as you click them.
 
 ## Something not working?
 
