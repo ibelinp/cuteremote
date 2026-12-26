@@ -111,6 +111,9 @@ CuteRemote and SpectraRemote use the same digital voice, so they can talk to eac
 - **RADE** listens for V1 and V2 at the same time. You pick which one to send; V2, the one
   FreeDV 3.0 uses, is the default. **CLEAN** keeps a V2 signal inside its own channel, with far
   less splatter beside it.
+  **V2EXP** sends the same V2 signal, but receives V2 with RADE2-RX, my own experimental
+  receiver: a neural network that goes straight from the received carriers to speech. Switch
+  between V2 and V2EXP while listening to compare; it reads the V2 callsign too.
 - **Mondrian** is my own neural digital voice for HF: clear, full speech with no hiss, in an
   ordinary SSB channel, and it gets rougher little by little instead of cutting out.
   [Hear it next to SSB and RADE](https://ibelinp.github.io/mondrian-vocoder-demo/).
