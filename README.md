@@ -85,7 +85,7 @@ radios on your network and names them, so you don't have to look up the address.
 - **Work FT8 and JS8** without another program.
 - **Use APRS** on 2 meters with the IC-705: a map, weather, beacons and messages.
 - **See where the band is open**, worked out from the FT8 stations you hear.
-- **Talk in digital voice:** [RADE V1 and V2, Mondrian, NORA and Escher](#digital-voice), with
+- **Talk in digital voice:** [RADE V1 and V2, Mondrian, NORA, PACE and Escher](#digital-voice), with
   nothing else to install.
 - **Send and receive SSTV pictures.**
 - **Record** what you hear as a WAV file.
@@ -95,15 +95,16 @@ radios on your network and names them, so you don't have to look up the address.
 
 ## Digital voice
 
-Four kinds are built in, all for both receive and transmit. Click one, and when a signal comes
+Five kinds are built in, all for both receive and transmit. Click one, and when a signal comes
 in you hear the voice instead of the radio's audio. To talk, hold PTT as usual. In Mondrian,
-NORA and Escher, wait for the green **TALK** light first.
+NORA and Escher, wait for the green **TALK** light first. In PACE you can talk at once.
 
 | | Where | Who you can talk to |
 |---|---|---|
 | **RADE V1 and V2** | HF, on SSB | anyone using [FreeDV](https://freedv.org) RADE |
 | **[Mondrian](https://ibelinp.github.io/mondrian-vocoder-demo/)** | HF, on SSB | other Mondrian stations |
 | **[NORA](https://github.com/ibelinp/nora-vocoder)** V1 and V2 | HF, on SSB, narrower | other NORA stations on the same version |
+| **PACE** | HF, on SSB, 0.6 kHz wide | other PACE stations on the same version |
 | **[Escher](https://ibelinp.github.io/escher-vocoder-demo/)** | FM, on 10 meters and up | other Escher stations |
 
 CuteRemote and SpectraRemote use the same digital voice, so they can talk to each other.
@@ -120,12 +121,16 @@ CuteRemote and SpectraRemote use the same digital voice, so they can talk to eac
 - **NORA** is a narrower experiment based on Mondrian. **V2**, the default, is about 0.8 kHz
   wide and V1 about 1.4 kHz. Mondrian can't hear either, and V1 and V2 can't hear each other,
   so both ends must pick NORA and the same version. SpectraRemote 0.9.13 has V1 only.
+- **PACE** is my narrowest digital voice yet, about 0.6 kHz wide. It can't hear Mondrian or
+  NORA, nor they it. It sends your callsign in front of an over when it hasn't gone out for
+  5 minutes, briefly at the start and end of each over, and in your pauses, so there's no wait
+  before you talk.
 - **Escher** is the same idea for FM channels.
   [Hear it next to ordinary FM](https://ibelinp.github.io/escher-vocoder-demo/). It was designed
   for a software-defined radio. Here it goes through the radio's normal FM audio, so it needs a
   much stronger signal than on the Escher page.
 
-Your callsign goes out with every over in RADE V2, Mondrian, NORA and Escher, and the panel shows
+Your callsign goes out with every over in RADE V2, Mondrian, NORA, PACE and Escher, and the panel shows
 the station you're hearing. Tick **REPORT** to show your station on the public
 [FreeDV Reporter](https://qso.freedv.org) (RADE) or
 [HF Digital Voice Reporter](https://hamdv.rfcake.com) list. It's off until you do.
