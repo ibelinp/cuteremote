@@ -22,10 +22,10 @@ as the network.
 | | | Tested |
 |---|---|---|
 | **[Mac](https://github.com/ibelinp/cuteremote/releases/latest/download/CuteRemote-mac.dmg)** | Apple silicon (M1 or later), macOS 14 or later | ✅ Yes, on my own radios, every day |
-| **[Windows](https://github.com/ibelinp/cuteremote/releases/latest/download/CuteRemote-windows.zip)** | Windows 10 or 11, 64-bit (x64) | ⚠️ **Not yet.** It builds and passes its self-tests, but I haven't connected it to a radio |
+| **[Windows](https://github.com/ibelinp/cuteremote/releases/latest/download/CuteRemote-windows.zip)** | Windows 10 or 11, 64-bit (x64) | ✅ Yes, with a radio |
 
-> **Windows users, you're the first.** The Windows version is the same program, built from the
-> same code, but nobody has run it with a radio yet. Please try it, and
+> **Windows users:** the Windows version is the same program, built from the same code, and it
+> has now been tried with a radio. It still gets less use than the Mac one, so please
 > [tell me how it went](https://github.com/ibelinp/cuteremote/issues), good or bad.
 
 This is a **beta**. It's free to use, and it isn't open source: this page has the program,
