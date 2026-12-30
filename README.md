@@ -122,9 +122,8 @@ CuteRemote and SpectraRemote use the same digital voice, so they can talk to eac
   wide and V1 about 1.4 kHz. Mondrian can't hear either, and V1 and V2 can't hear each other,
   so both ends must pick NORA and the same version. SpectraRemote 0.9.13 has V1 only.
 - **PACE** is my narrowest digital voice yet, about 0.6 kHz wide. It can't hear Mondrian or
-  NORA, nor they it. It sends your callsign in front of an over when it hasn't gone out for
-  5 minutes, briefly at the start and end of each over, and in your pauses, so there's no wait
-  before you talk.
+  NORA, nor they it. It sends your callsign by itself at both ends of every over and in your
+  pauses, so there's no wait before you talk.
 - **Escher** is the same idea for FM channels.
   [Hear it next to ordinary FM](https://ibelinp.github.io/escher-vocoder-demo/). It was designed
   for a software-defined radio. Here it goes through the radio's normal FM audio, so it needs a
