@@ -104,7 +104,7 @@ NORA and Escher, wait for the green **TALK** light first. In PACE you can talk a
 | **RADE V1 and V2** | HF, on SSB | anyone using [FreeDV](https://freedv.org) RADE |
 | **[Mondrian](https://ibelinp.github.io/mondrian-vocoder-demo/)** | HF, on SSB | other Mondrian stations |
 | **[NORA](https://github.com/ibelinp/nora-vocoder)** V1 and V2 | HF, on SSB, narrower | other NORA stations on the same version |
-| **PACE** | HF, on SSB, 0.6 kHz wide | other PACE stations on the same version |
+| **[PACE](https://github.com/ibelinp/pace-vocoder)** | HF, on SSB, 0.6 kHz wide | other PACE stations on the same version |
 | **[Escher](https://ibelinp.github.io/escher-vocoder-demo/)** | FM, on 10 meters and up | other Escher stations |
 
 CuteRemote and SpectraRemote use the same digital voice, so they can talk to each other.
