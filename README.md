@@ -87,6 +87,8 @@ radios on your network and names them, so you don't have to look up the address.
 - **See where the band is open**, worked out from the FT8 stations you hear.
 - **Talk in digital voice:** [RADE V1 and V2, Mondrian, NORA, PACE and Escher](#digital-voice), with
   nothing else to install.
+- **Find digital voice on the band:** **FIND DV** tells you when RADE, NORA, PACE or Mondrian is on
+  the air, [and which](#find-dv).
 - **Send and receive SSTV pictures.**
 - **Record** what you hear as a WAV file.
 - **Identify** with one click: **CW ID** in Morse, or **FFT ID**, which draws your callsign on the
@@ -133,6 +135,14 @@ Your callsign goes out with every over in RADE V2, Mondrian, NORA, PACE and Esch
 the station you're hearing. Tick **REPORT** to show your station on the public
 [FreeDV Reporter](https://qso.freedv.org) (RADE) or
 [HF Digital Voice Reporter](https://hamdv.rfcake.com) list. It's off until you do.
+
+### FIND DV
+
+Click **FIND DV** in the spectrum's top-right corner, and CuteRemote listens in USB for RADE V1 and
+V2, NORA V1 and V2, PACE and Mondrian. When it hears one, a bar in the mode's colour marks the
+signal, a tag shows the mode, an SNR estimate and how far off tune it is, and that mode's button
+lights up with its version. Click the lit button to listen. FIND DV only tells you: it never changes
+your mode, tuning or any radio setting. It's N4IP's digital voice detector, as in SpectraRemote.
 
 ## On the air
 
